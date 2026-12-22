@@ -1,0 +1,21 @@
+*================================================
+* 4 OHM LOUDSPEAKER MODEL
+* Simplified electrical equivalent
+* Pins: 1 = IN+, 2 = IN-
+*================================================
+
+.SUBCKT SPEAKER_4R 1 2
+
+* Voice coil resistance and inductance
+RVOICE 1 3 3.2
+LVOICE 3 4 0.5m
+
+* Mechanical resonance equivalent branch
+RRES 4 5 18
+LRES 5 6 2m
+CRES 6 4 220u
+
+* Additional high-frequency impedance
+RHF 4 2 100k
+
+.ENDS SPEAKER_4R

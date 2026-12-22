@@ -1,0 +1,26 @@
+* Simplified TLV9362 behavioural model (not a TI model)
+.subckt TLV9362_SIMPLE out1 in1- in1+ vee in2+ in2- out2 vcc
+X1 in1+ in1- vcc vee out1 TLV9362_CH
+X2 in2+ in2- vcc vee out2 TLV9362_CH
+.ends
+
+.subckt TLV9362_CH inp inn vcc vee out
+* input capacitance and resistance
+Cin inp inn 9p
+Rin inp inn 100meg
+* gain stage: 130 dB, 10.6 MHz GBW, 25 V/us, 0.4 mV offset
+B1 0 n1 I=2.5m*tanh(2.664*(V(inp)-V(inn)+0.4m))
+R1 n1 0 475meg
+C1 n1 0 100p
+* clamp to the supply rails
+D1 n1 vcc DCLAMP
+D2 vee n1 DCLAMP
+* second pole at about 20 MHz
+E1 n2 0 n1 0 1
+R2 n2 n3 1k
+C2 n3 0 7.96p
+* output buffer and resistance (estimated)
+E2 n4 0 n3 0 1
+Ro n4 out 100
+.model DCLAMP D(IS=1e-12 N=0.05)
+.ends

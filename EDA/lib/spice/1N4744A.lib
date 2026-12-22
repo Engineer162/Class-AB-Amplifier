@@ -1,0 +1,4 @@
+* 1N4744A - 15 V zener diode (1N4744A)
+* Generic approximation from datasheet key figures; not a manufacturer model.
+* KiCad: Sim.Device=D  Sim.Type=(model)  Sim.Library=1N4744A.lib  Sim.Name=1N4744A  Sim.Pins=1=K 2=A
+.model 1N4744A D(BV=15 IBV=17m RS=2.5 N=1.5 IS=10n CJO=150p M=0.33 VJ=0.75 TT=50n)

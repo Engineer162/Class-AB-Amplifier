@@ -1,0 +1,5 @@
+
+* BD139 NPN medium power transistor
+* Generic simulation model
+
+.MODEL BD139 NPN( IS=1.0E-13 BF=100 NF=1.0 VAF=100 IKF=1.0 ISE=1.0E-13 NE=1.5 BR=5 NR=1.0 VAR=20 IKR=0.5 RB=2 RC=0.5 RE=0.2 CJE=100p VJE=0.75 MJE=0.33 CJC=30p VJC=0.55 MJC=0.33 TF=300n TR=2u)
