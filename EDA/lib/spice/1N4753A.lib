@@ -1,0 +1,4 @@
+* 1N4753A - 36 V zener diode
+* Generic approximation from datasheet key figures; not a manufacturer model.
+* KiCad: Sim.Device=D  Sim.Type=(model)  Sim.Library=1N4753A.lib  Sim.Name=1N4753A  Sim.Pins=1=K 2=A
+.model 1N4753A D(BV=36 IBV=7m RS=10 N=1.5 IS=10n CJO=75p M=0.33 VJ=0.75 TT=50n)

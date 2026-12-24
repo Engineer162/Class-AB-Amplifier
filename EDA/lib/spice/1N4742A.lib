@@ -1,0 +1,4 @@
+* 1N4742A - 12 V zener diode (1N4742A)
+* Generic approximation from datasheet key figures; not a manufacturer model.
+* KiCad: Sim.Device=D  Sim.Type=(model)  Sim.Library=1N4742A.lib  Sim.Name=1N4742A  Sim.Pins=1=K 2=A
+.model 1N4742A D(BV=12 IBV=21 RS=2.5 N=1.5 IS=10n CJO=150p M=0.33 VJ=0.75 TT=50n)

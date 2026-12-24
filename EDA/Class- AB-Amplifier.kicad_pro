@@ -439,7 +439,7 @@
         "uuid": "31ab954a-2c12-45e9-aae2-c99268a8e8c5"
       }
     ],
-    "used_designators": "V1-7,#PWR1-40,D1-8,#GND1,R1-29,C1-23,U1,Q1-9,J1,L1,LS1",
+    "used_designators": "V1-7,#PWR1-85,D1-17,#GND1,R1-84,C1-49,U1-7,Q1-26,J1,L1-2,LS1-2,F1-2",
     "variants": []
   },
   "sheets": [
